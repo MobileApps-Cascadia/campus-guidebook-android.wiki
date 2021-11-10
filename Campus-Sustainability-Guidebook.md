@@ -6,3 +6,6 @@ The various elements are to guide sustainability interest, efforts, and actions 
 
 ## Focus   
 The focus is to have sustainable ideas, options, and ways to be connected to campus and society on a journey to sustainability.  This should connect people to options and resources – the focus on-campus locations in the app, but also having clickable actions or interactive elements of the app for users. 
+
+## Our Users
+UWB and Cascadia students and faculty, campus visitors, students in the Cascadia Bachelors of Sustainable Practice degree program.
