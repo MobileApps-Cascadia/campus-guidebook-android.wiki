@@ -1,0 +1,1 @@
+This app is developed by the students in the Mobile App Development [(BAS degree) program at Cascadia College](https://www.cascadia.edu/) for the Bachelor's Sustainability program.
