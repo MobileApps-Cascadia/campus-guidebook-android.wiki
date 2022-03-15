@@ -5,7 +5,7 @@ This is the Campus Guidebook App welcome page, where the user can navigate into 
 <br><br>
 
 ## Events Page
-Navigating to the Events card will show the list of events.  The user can choose to navigate to each event card to see meeting details of the event and also subscribe to an event they want to attend. To create an event, a club leader/admin can click on the "+" floating action button. 
+Navigating to the Events card will show the list of events.  The user can choose to navigate to each event card to see meeting details of the event and also subscribe to an event they want to attend. A club leader/admin can also click on the "+" floating action button to create an event. 
 
 ![Events2022-03-14 145030](https://user-images.githubusercontent.com/37389043/158276955-55d46208-c326-44e6-a37b-96ba81e838cf.png)
 <br><br>
@@ -16,6 +16,12 @@ After clicking the create event button, the user can specify the event's name, d
 ![CreateEvent2022-03-14 145036](https://user-images.githubusercontent.com/37389043/158277110-eef4a668-569c-42cc-9031-cf5ffbd7dfa9.png)
 <br><br>
 
+## Event Details Page
+After clicking on an event card, the user can see the event's meeting location, time, and contact person. The user can also choose to subscribe to the event they wish to attend.  
+
+![EventDetail2022-03-14 185831](https://user-images.githubusercontent.com/37389043/158290961-d748b142-5795-4086-bc18-05d75c6d8af2.png)
+
+<br><br>
 ## Sustainability Page
 Here is the page for the Sustainability Practices on campus, where the user can learn about all the sustainable practices on campus. 
 
