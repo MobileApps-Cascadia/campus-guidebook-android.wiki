@@ -12,7 +12,7 @@ Here are the data fields, types, and definitions of each data being stored.
 
 ![2022-03-14 135739](https://user-images.githubusercontent.com/37389043/158264707-ee6767ed-1401-40a0-a6ce-2a7bf78bb972.png)
 
-![image](https://github.com/MobileApps-Cascadia/campus-guidebook-android/assets/77463529/280d0dd3-2225-4e20-9d2b-ed916e76f8b0)
+![image](https://github.com/MobileApps-Cascadia/campus-guidebook-android/assets/77463529/6ae0a9fb-2975-4d77-a57d-0d23d72d9735)
 
 
 
