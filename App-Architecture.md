@@ -1,13 +1,13 @@
 ## Main Page
 This is the Campus Guidebook App welcome page, where the user can navigate into different areas of the app.
 
-![Homepage2022-03-14 144902](https://user-images.githubusercontent.com/37389043/158276703-32ff678f-3593-4169-80ff-583b5a3006f9.png)
+![image](https://github.com/MobileApps-Cascadia/campus-guidebook-android/assets/77463529/4419f288-cac0-4cc9-aba0-12e41b1b04cd)
 <br><br>
 
 ## Events Page
 Navigating to the Events card will show the list of events.  The user can choose to navigate to each event card to see meeting details of the event and also subscribe to an event they want to attend. A club leader/admin can also click on the "+" floating action button to create an event. 
 
-![Events2022-03-14 145030](https://user-images.githubusercontent.com/37389043/158276955-55d46208-c326-44e6-a37b-96ba81e838cf.png)
+![image](https://github.com/MobileApps-Cascadia/campus-guidebook-android/assets/77463529/f23346bb-8deb-4841-8e52-609a4b676c8c)
 <br><br>
 
 ## Create Event Page
@@ -37,7 +37,7 @@ After navigating to a Sustainability features card, the user can see more detail
 ## Clubs Page
 Navigating to the Clubs card, the user can see a list of all the active clubs on campus.  
 
-![Clubs2022-03-14 145610](https://user-images.githubusercontent.com/37389043/158277857-230a1a02-8199-42ca-846c-6088cd8472b9.png)
+![image](https://github.com/MobileApps-Cascadia/campus-guidebook-android/assets/77463529/925f330a-9f4d-4f15-95ac-fb205327b3cf)
 <br><br>
 
 ## Club Details Page
